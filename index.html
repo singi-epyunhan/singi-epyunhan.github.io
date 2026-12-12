@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>신기이편한부동산 061-683-5051 | 여수 소제지구 중흥S-클래스 우미린</title>
-<meta name="description" content="신기이편한부동산 061-683-5051 · 모델하우스 상담 박일순 실장 010-4651-4893. 여수 소제지구 중흥S-클래스 우미린 총 1,679세대, 분양가상한제, 계약금 1,000만 원 입주 시까지, 중도금 무이자, 27.5. 전매 제한 해제, 29.6. 입주 예정.">
-<meta name="keywords" content="신기이편한부동산, 박일순, 061-683-5051, 010-4651-4893, 여수 소제지구, 중흥S-클래스, 우미린, 여수 분양가상한제, 여수 계약금 천만원, 모델하우스 방문예약">
+<title>신기이편한공인중개사사무소 061-683-5051 | 여수 소제지구 중흥S-클래스 우미린</title>
+<meta name="description" content="신기이편한공인중개사사무소 061-683-5051 · 모델하우스 상담 박일순 실장 010-4651-4893. 여수 소제지구 중흥S-클래스 우미린 총 1,679세대, 분양가상한제, 계약금 1,000만 원 입주 시까지, 중도금 무이자, 27.5. 전매 제한 해제, 29.6. 입주 예정.">
+<meta name="keywords" content="신기이편한공인중개사사무소, 박일순, 061-683-5051, 010-4651-4893, 여수 소제지구, 중흥S-클래스, 우미린, 여수 분양가상한제, 여수 계약금 천만원, 모델하우스 방문예약">
 <meta property="og:type" content="website">
-<meta property="og:title" content="신기이편한부동산 061-683-5051 | 여수 소제지구 중흥S-클래스 우미린">
+<meta property="og:title" content="신기이편한공인중개사사무소 061-683-5051 | 여수 소제지구 중흥S-클래스 우미린">
 <meta property="og:description" content="분양가상한제 · 계약금 1,000만 원 입주 시까지 · 중도금 전액 무이자 · 27.5. 전매 제한 해제 · 29.6. 입주 예정. 박일순 실장 010-4651-4893.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -50,9 +50,9 @@
     border-bottom:1px solid rgba(216,180,106,.22);
   }
   .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:54px;gap:10px}
-  .brand{display:flex;align-items:center;gap:8px;color:#fff;font-weight:800;letter-spacing:-.02em;font-size:14px;min-width:0;white-space:nowrap}
+  .brand{display:flex;align-items:center;gap:8px;color:#fff;font-weight:800;letter-spacing:-.02em;font-size:14px;min-width:0;white-space:nowrap;flex:1 1 auto}
   .brand .nm{overflow:hidden;text-overflow:ellipsis}
-  @media(max-width:520px){.brand{font-size:12.5px;letter-spacing:-.03em}.brand .mark{width:23px;height:23px;font-size:12px}}
+  .brand .tel{margin-left:5px;color:#c3d1e6;font-weight:700}
   .brand .mark{
     width:26px;height:26px;border-radius:8px;flex:0 0 auto;
     background:linear-gradient(145deg,var(--gold),var(--gold-deep));
@@ -60,8 +60,13 @@
   }
   .topbar .call{
     display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:var(--navy-900);
-    background:linear-gradient(145deg,#f0d9a8,var(--gold));padding:7px 13px;border-radius:999px;text-decoration:none;white-space:nowrap;
+    background:linear-gradient(145deg,#f0d9a8,var(--gold));padding:7px 13px;border-radius:999px;text-decoration:none;white-space:nowrap;flex:0 0 auto;
   }
+  /* 상호가 길어져 좁은 화면에서 글자 크기·표시 항목을 단계적으로 줄임 */
+  @media(max-width:560px){.brand .tel{display:none}}
+  @media(max-width:520px){.brand{font-size:12.5px;letter-spacing:-.03em}.brand .mark{width:23px;height:23px;font-size:12px}}
+  @media(max-width:400px){.brand{font-size:12px}.brand .mark{width:21px;height:21px;font-size:11px}.topbar .call{font-size:12px;padding:6px 10px}}
+  @media(max-width:340px){.topbar .call .lbl{display:none}}
 
   /* ── HERO ── */
   .hero{
@@ -74,7 +79,7 @@
     background:radial-gradient(circle,rgba(216,180,106,.18),transparent 70%);pointer-events:none;
   }
   .eyebrow{
-    display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;
+    display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px 8px;padding:6px 14px;border-radius:999px;line-height:1.45;
     background:rgba(216,180,106,.14);border:1px solid rgba(216,180,106,.45);
     color:#f3dca9;font-size:12.5px;font-weight:700;letter-spacing:.02em;
   }
@@ -103,6 +108,9 @@
   .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.26)}
   .btn-navy{background:var(--navy-900);color:#fff;box-shadow:0 10px 24px rgba(13,33,66,.2)}
   .btn-soft{background:#edf1f7;color:var(--navy-900);border:1px solid #d9e1ed}
+  .btn-office{flex-wrap:wrap;gap:2px 8px;text-align:center;justify-content:center;line-height:1.35}
+  .btn-office .telpart{opacity:.72;font-weight:700;white-space:nowrap}
+  @media(max-width:560px){.cta-row .btn{width:100%}}
 
   /* ── SECTION ── */
   section{padding:38px 0}
@@ -148,17 +156,20 @@
   .info-card{padding:24px 22px}
   .info-card h3{margin:0 0 14px;font-size:17.5px;font-weight:900;color:var(--navy-900)}
   .contact-item{
-    display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 12px;border-radius:14px;
+    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:13px 12px;border-radius:14px;
     background:#f7f9fc;border:1px solid var(--line);margin-bottom:10px;text-decoration:none;
   }
   .contact-item .role{font-size:12px;color:var(--muted);font-weight:700}
-  .contact-item .name{font-size:15px;font-weight:900;color:var(--navy-900)}
+  .contact-item > div{min-width:0}
+  .contact-item .name{font-size:15px;font-weight:900;color:var(--navy-900);line-height:1.35}
   .contact-item .num{font-size:14px;font-weight:900;color:var(--navy-800);white-space:nowrap;flex-shrink:0}
+  @media(max-width:400px){.contact-item .name{font-size:13.8px}.contact-item .num{font-size:13.2px}}
   .place-box{padding:14px;border-radius:14px;background:#fafbfe;border:1px solid var(--line);margin-top:12px;font-size:13.5px;color:#3d4a5d}
   .place-box b{color:var(--navy-900);display:block;margin-bottom:4px}
 
   footer{background:var(--navy-900);color:#93a4bf;padding:34px 0 28px;font-size:12.4px;line-height:1.75}
-  footer .fbrand{color:#fff;font-weight:900;font-size:15px;letter-spacing:-.02em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+  footer .fbrand{color:#fff;font-weight:900;font-size:15px;letter-spacing:-.02em;margin-bottom:10px;display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;line-height:1.4}
+  @media(max-width:400px){footer .fbrand{font-size:13.8px}}
   footer .fline{display:block}
   footer a{color:#c8d5e8;text-decoration:none}
   footer .disc{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1);color:#7c8ca6;font-size:11.6px;line-height:1.7}
@@ -184,14 +195,14 @@
 
 <div class="topbar">
   <div class="wrap">
-    <div class="brand"><span class="mark">🏡</span> <span class="nm">신기이편한부동산 061-683-5051</span></div>
-    <a class="call" href="tel:01046514893">📞 박일순 실장</a>
+    <div class="brand"><span class="mark">🏡</span> <span class="nm">신기이편한공인중개사사무소<span class="tel"> 061-683-5051</span></span></div>
+    <a class="call" href="tel:01046514893">📞<span class="lbl"> 박일순 실장</span></a>
   </div>
 </div>
 
 <header class="hero">
   <div class="wrap">
-    <span class="eyebrow">YEOSU SOJE DISTRICT · 신기이편한부동산</span>
+    <span class="eyebrow">YEOSU SOJE DISTRICT · 신기이편한공인중개사사무소</span>
     <h1>소제지구 중흥S-클래스·우미린<br><span class="gold">84㎡A 고층 바다뷰</span> 프리미엄</h1>
     <p class="lead">분양가상한제 적용 · 27.5. 전매 제한 해제 · 29.6. 입주 예정.<br>전용 84㎡ 기준층 약 4억 7천만 원대, 총 1,679세대 대단지의 기회를 잡으세요.</p>
     <ul class="chips">
@@ -202,7 +213,7 @@
     </ul>
     <div class="cta-row">
       <a class="btn btn-gold" href="tel:01046514893">📞 박일순 실장 010-4651-4893</a>
-      <a class="btn btn-ghost" href="tel:0616835051">🏢 신기이편한부동산 061-683-5051</a>
+      <a class="btn btn-ghost btn-office" href="tel:0616835051"><span>🏢 신기이편한공인중개사사무소</span> <span class="telpart">061-683-5051</span></a>
       <a class="btn btn-ghost" href="#reserve">📝 방문예약 남기기</a>
     </div>
   </div>
@@ -216,7 +227,7 @@
       <div class="card" style="padding:20px 18px;text-align:center;">
         <span class="kicker" style="display:inline-block;margin-bottom:6px;font-size:12px;font-weight:800;letter-spacing:.1em;color:#b8934a;">KEY BRIEFING VIDEO</span>
         <h2 style="margin:0 0 8px;font-size:20px;color:#12233f;letter-spacing:-.02em;">🎬 여수 중흥S-클래스 우미린 핵심 안내</h2>
-        <p style="margin:0 0 14px;font-size:13.5px;color:#516175;line-height:1.6;">분양가상한제 · 계약금 1,000만 원 입주 때까지 · 중도금 전액 무이자<br>전매 매칭 신기이편한부동산 · <b>박일순 실장 010-4651-4893</b></p>
+        <p style="margin:0 0 14px;font-size:13.5px;color:#516175;line-height:1.6;">분양가상한제 · 계약금 1,000만 원 입주 때까지 · 중도금 전액 무이자<br>전매 매칭 신기이편한공인중개사사무소 · <b>박일순 실장 010-4651-4893</b></p>
         <video controls playsinline preload="metadata" poster="park_poster.jpg" style="width:100%;max-width:380px;margin:0 auto;display:block;border-radius:16px;box-shadow:0 12px 32px rgba(7,21,44,.18);background:#07152c;">
           <source src="park_promo.mp4?v=20261212" type="video/mp4">
           브라우저가 동영상을 지원하지 않습니다.
@@ -235,11 +246,11 @@
       <div class="sec-head" style="text-align:center;">
         <span class="kicker">OFFICIAL GUIDE &amp; MODEL HOUSE</span>
         <h2>분양 핵심 조건 및 현장 모형도</h2>
-        <p>84㎡ A타입 바다뷰 프리미엄 · 신기이편한부동산(061-683-5051) · 박일순 실장(010-4651-4893)</p>
+        <p>84㎡ A타입 바다뷰 프리미엄 · 신기이편한공인중개사사무소(061-683-5051) · 박일순 실장(010-4651-4893)</p>
       </div>
       <div style="max-width:560px;margin:0 auto;">
         <div class="card">
-          <img src="poster.jpg" alt="여수 소제지구 중흥S-클래스 우미린 안내 포스터 — 신기이편한부동산 061-683-5051, 박일순 실장 010-4651-4893" loading="eager">
+          <img src="poster.jpg" alt="여수 소제지구 중흥S-클래스 우미린 안내 포스터 — 신기이편한공인중개사사무소 061-683-5051, 박일순 실장 010-4651-4893" loading="eager">
         </div>
       </div>
     </div>
@@ -342,7 +353,7 @@
       <div class="sec-head">
         <span class="kicker">RESERVATION &amp; CONSULTING</span>
         <h2>모델하우스 방문예약 · 상담 신청</h2>
-        <p>박일순 실장(010-4651-4893) 또는 신기이편한부동산(061-683-5051)으로 바로 연결됩니다.</p>
+        <p>박일순 실장(010-4651-4893) 또는 신기이편한공인중개사사무소(061-683-5051)로 바로 연결됩니다.</p>
       </div>
 
       <div class="reserve-wrap">
@@ -387,7 +398,7 @@
           <a class="contact-item" href="tel:0616835051">
             <div>
               <span class="role">협찬 · 전매 · 분양 상담</span>
-              <span class="name" style="display:block;">신기이편한부동산</span>
+              <span class="name" style="display:block;">신기이편한공인중개사사무소</span>
             </div>
             <span class="num">061-683-5051</span>
           </a>
@@ -451,8 +462,8 @@
 
 <footer>
   <div class="wrap">
-    <div class="fbrand"><span class="mark" style="width:24px;height:24px;border-radius:7px;background:linear-gradient(145deg,#d8b46a,#b8934a);color:#12233f;display:grid;place-items:center;font-size:12px;font-weight:900">🏡</span> 신기이편한부동산 · 박일순 대표</div>
-    <span class="fline">신기이편한부동산 <a href="tel:0616835051">061-683-5051</a></span>
+    <div class="fbrand"><span class="mark" style="width:24px;height:24px;border-radius:7px;background:linear-gradient(145deg,#d8b46a,#b8934a);color:#12233f;display:grid;place-items:center;font-size:12px;font-weight:900">🏡</span> 신기이편한공인중개사사무소 · 박일순 대표</div>
+    <span class="fline">신기이편한공인중개사사무소 <a href="tel:0616835051">061-683-5051</a></span>
     <span class="fline">등록번호 : 46130-2024-00007 · 주소 : 전라남도 여수시 신기북3길 45-17</span>
     <div class="disc">
       ※ 본 페이지의 이미지는 소비자의 이해를 돕기 위한 자료로 실제와 다를 수 있으며, 세부 분양 조건 및 계약 가능 동·호수는 반드시 현장 상담을 통해 확인하시기 바랍니다.
